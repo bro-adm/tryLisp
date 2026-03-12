@@ -1,0 +1,4 @@
+quicklisp and qlot are installed manually.
+
+qlot itself is not isnatlled via quicklip in the repl.
+it cna be, but its more conventional to install systems (pkgs) via the cli instead of from the repl

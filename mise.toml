@@ -1,0 +1,14 @@
+[tools]
+# Steel Bank Common Lisp (The industry standard implementation)
+"nix:sbcl" = "2.6.1"
+"nix:gnupg" = "latest"
+"nix:openssl" = "latest"
+
+# CL Scripts wrappers - ros (heavy blackbox standard), cl launch (simple unix style cl runner) - both are regardless of CCL SBCL etc...
+# Probably need envs to make it works
+# "nix:roswell" = "24.10.115"
+# "nix:cl-launch" = "4.1.4.1"
+
+[env]
+_.path = ["/Users/lbondy/.local/share/qlot/bin"]
+
